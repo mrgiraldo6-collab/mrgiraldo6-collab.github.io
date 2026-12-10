@@ -1,31 +1,65 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GanaMax</title>
+<title>GanaMax: app para Android</title>
+<meta name="description" content="GanaMax es una app para Android: completa tareas, junta puntos y retira a Nequi.">
 <style>
-:root{--bg:#F4FAF7;--tx:#12301F;--mu:#5E7A6B;--g:#067647;--card:#fff;--bd:#DCEBE3}
-@media (prefers-color-scheme:dark){:root{--bg:#0A1810;--tx:#E9F7EF;--mu:#92B3A1;--g:#6CE9A6;--card:#112419;--bd:#1F3D2D}}
+:root{--bg:#F4FAF7;--tx:#12301F;--mu:#5E7A6B;--g:#067647;--card:#fff;--bd:#DCEBE3;--btn:#067647}
+@media (prefers-color-scheme:dark){:root{--bg:#0A1810;--tx:#E9F7EF;--mu:#92B3A1;--g:#6CE9A6;--card:#112419;--bd:#1F3D2D;--btn:#1F9D63}}
 body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
 main{max-width:720px;margin:0 auto;padding:24px 18px 60px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:22px}
-h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:26px 0 6px;color:var(--g)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:22px;margin-bottom:16px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:0 0 8px;color:var(--g)}
 p,li{font-size:16px}a{color:var(--g)}.mu{color:var(--mu);font-size:14px}
-nav a{margin-right:16px;font-weight:600}
+ul{margin:0;padding-left:20px}li{margin-bottom:6px}
+nav{margin:0 0 18px}nav a{margin-right:16px;font-weight:600}
+.dl{display:block;text-align:center;background:var(--btn);color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:16px;border-radius:99px;margin-top:16px}
+.dl[aria-disabled="true"]{opacity:.55;pointer-events:none}
 .ad-wrap{margin:22px auto 0;text-align:center;max-width:100%;overflow:hidden}
 .ad-desktop{display:none}
 .ad-mobile{display:block}
 @media (min-width:768px){.ad-desktop{display:block}.ad-mobile{display:none}}
 </style></head><body><main>
-<p class="mu"><strong>GanaMax</strong> · <nav style="display:inline"><a href="index.html">Inicio</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos</a></nav></p>
+<p class="mu" style="margin:0 0 6px"><strong>GanaMax</strong></p>
+<nav><a href="index.html">Inicio</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos</a></nav>
+
 <div class="card">
 <h1>GanaMax</h1>
 <p>Aplicación para Android: completa tareas, junta puntos y retira a Nequi.</p>
+<a id="dl" class="dl" href="#" aria-disabled="true">Descargar para Android</a>
+<p id="dlmsg" class="mu" style="margin:10px 0 0;text-align:center">Disponible muy pronto.</p>
+</div>
+
+<div class="card">
+<h2>Cómo funciona</h2>
 <ul>
-<li><a href="privacidad.html">Política de privacidad</a></li>
-<li><a href="terminos.html">Términos y condiciones</a></li>
+<li>Ganas puntos viendo anuncios y videos dentro de la app.</li>
+<li>100 puntos equivalen a $1.000 COP.</li>
+<li>Hoy el canje se hace solo por Nequi. Otras opciones aparecerán cuando estén disponibles.</li>
 </ul>
+</div>
+
+<div class="card">
+<h2>Condiciones para canjear</h2>
+<ul>
+<li>Mínimo de 2.000 puntos para pedir un canje.</li>
+<li>Haber visto 50 anuncios en la semana.</li>
+<li>Un canje por semana, y solo en los días habilitados dentro de la app.</li>
+<li>Una cuenta por número de celular.</li>
+<li>El primer canje se confirma en los próximos 7 días y los siguientes en los próximos 3.</li>
+</ul>
+<p class="mu" style="margin:12px 0 0">Los puntos no se garantizan: pueden perderse si desinstalas la app o borras sus datos. Lee los <a href="terminos.html">Términos</a> completos antes de usarla.</p>
+</div>
+
+<div class="card">
+<h2>Cómo instalarla</h2>
+<p style="margin:0">Si la descargas desde esta página, Android te pedirá permitir instalar apps de este origen. Es un aviso normal en apps que no vienen de una tienda. Actívalo solo para tu navegador y vuelve a abrir el archivo.</p>
+</div>
+
+<div class="card">
 <h2>Contacto</h2>
-<p>Mariluz Giraldo, Pereira, Colombia. <a href="mailto:contacto@ganamaxapp.com">contacto@ganamaxapp.com</a></p>
+<p style="margin:0 0 10px">Mariluz Giraldo, Pereira, Colombia. <a href="mailto:contacto@ganamaxapp.com">contacto@ganamaxapp.com</a></p>
+<p class="mu" style="margin:0"><a href="privacidad.html">Política de privacidad</a> · <a href="terminos.html">Términos y condiciones</a></p>
 </div>
 
 <div class="ad-wrap ad-mobile">
@@ -56,4 +90,13 @@ nav a{margin-right:16px;font-weight:600}
 
 </main>
 <script data-cfasync="false" src="https://bicea.org/14/83ca74cba4f6b3a94f808cd308440af7"></script>
+<script>
+// Pega aquí el enlace del APK (o de la tienda) cuando lo tengas. Mientras esté vacío, el botón queda desactivado.
+var APK = "";
+if (APK) {
+  var b = document.getElementById("dl");
+  b.href = APK; b.removeAttribute("aria-disabled");
+  document.getElementById("dlmsg").textContent = "Android 5.0 o superior.";
+}
+</script>
 </body></html>
