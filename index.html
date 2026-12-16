@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GanaMax: app para Android</title>
-<meta name="description" content="GanaMax es una app para Android: completa tareas, junta puntos y retira a Nequi.">
+<meta name="description" content="GanaMax es una app para Android: completa ofertas, junta puntos y canjea a Nequi.">
 <style>
 :root{--bg:#F4FAF7;--tx:#12301F;--mu:#5E7A6B;--g:#067647;--card:#fff;--bd:#DCEBE3;--btn:#067647}
 @media (prefers-color-scheme:dark){:root{--bg:#0A1810;--tx:#E9F7EF;--mu:#92B3A1;--g:#6CE9A6;--card:#112419;--bd:#1F3D2D;--btn:#1F9D63}}
@@ -25,7 +25,7 @@ nav{margin:0 0 18px}nav a{margin-right:16px;font-weight:600}
 
 <div class="card">
 <h1>GanaMax</h1>
-<p>Aplicación para Android: completa tareas, junta puntos y retira a Nequi.</p>
+<p>Aplicación para Android: completa ofertas, junta puntos y canjea a Nequi.</p>
 <a id="dl" class="dl" href="#" aria-disabled="true">Descargar para Android</a>
 <p id="dlmsg" class="mu" style="margin:10px 0 0;text-align:center">Disponible muy pronto.</p>
 </div>
@@ -33,7 +33,7 @@ nav{margin:0 0 18px}nav a{margin-right:16px;font-weight:600}
 <div class="card">
 <h2>Cómo funciona</h2>
 <ul>
-<li>Ganas puntos viendo anuncios y videos dentro de la app.</li>
+<li>Ganas puntos completando ofertas dentro de la app: juegos, aplicaciones y encuestas.</li>
 <li>100 puntos equivalen a $1.000 COP.</li>
 <li>Hoy el canje se hace solo por Nequi. Otras opciones aparecerán cuando estén disponibles.</li>
 </ul>
@@ -43,10 +43,9 @@ nav{margin:0 0 18px}nav a{margin-right:16px;font-weight:600}
 <h2>Condiciones para canjear</h2>
 <ul>
 <li>Mínimo de 2.000 puntos para pedir un canje.</li>
-<li>Haber visto 50 anuncios en la semana.</li>
 <li>Un canje por semana, y solo en los días habilitados dentro de la app.</li>
 <li>Una cuenta por número de celular.</li>
-<li>El primer canje se confirma en los próximos 7 días y los siguientes en los próximos 3.</li>
+<li>Los pagos pueden tardar 60 días o más, porque dependen de que la red de ofertas nos pague. Si un anunciante anula una oferta, esos puntos se descuentan.</li>
 </ul>
 <p class="mu" style="margin:12px 0 0">Los puntos no se garantizan: pueden perderse si desinstalas la app o borras sus datos. Lee los <a href="terminos.html">Términos</a> completos antes de usarla.</p>
 </div>
@@ -91,8 +90,8 @@ nav{margin:0 0 18px}nav a{margin-right:16px;font-weight:600}
 </main>
 <script data-cfasync="false" src="https://bicea.org/14/83ca74cba4f6b3a94f808cd308440af7"></script>
 <script>
-// Pega aquí el enlace del APK (o de la tienda) cuando lo tengas. Mientras esté vacío, el botón queda desactivado.
-var APK = "https://github.com/mrgiraldo6-collab/mrgiraldo6-collab.github.io/releases/download/v1.1.0.3/Ganamax.apk";
+// Este enlace siempre baja la ÚLTIMA versión publicada en Releases (el archivo debe llamarse Ganamax.apk).
+var APK = "https://github.com/mrgiraldo6-collab/mrgiraldo6-collab.github.io/releases/latest/download/Ganamax.apk";
 if (APK) {
   var b = document.getElementById("dl");
   b.href = APK; b.removeAttribute("aria-disabled");
